@@ -30,31 +30,32 @@ venv/
 
 # Runtime / large media uploads & local sessions
 # (Keep folder structure .gitkeep & sample manifest/metadata files)
-As Is ByDesign VidGen/content-production/production/*/03_voiceover/sentences/*.wav
-As Is ByDesign VidGen/content-production/production/*/03_voiceover/sentences/*.mp3
-As Is ByDesign VidGen/content-production/production/*/03_voiceover/sentences/*.m4a
-As Is ByDesign VidGen/content-production/production/*/03_voiceover/master.wav
-As Is ByDesign VidGen/content-production/production/*/03_voiceover/master.mp3
-As Is ByDesign VidGen/content-production/production/*/04_avatar/reference/*.png
-As Is ByDesign VidGen/content-production/production/*/04_avatar/reference/*.jpg
-As Is ByDesign VidGen/content-production/production/*/04_avatar/reference/*.jpeg
-As Is ByDesign VidGen/content-production/production/*/04_avatar/clips/*.mp4
-As Is ByDesign VidGen/content-production/production/*/04_avatar/clips/*.webm
-As Is ByDesign VidGen/content-production/production/*/05_assets/original-footage/*
-As Is ByDesign VidGen/content-production/production/*/05_assets/ai-visuals/*
-As Is ByDesign VidGen/content-production/production/*/07_render/drafts/*.mp4
-As Is ByDesign VidGen/content-production/production/*/07_render/final/*.mp4
-!As Is ByDesign VidGen/content-production/**/.gitkeep
-!As Is ByDesign VidGen/content-production/**/*.json
-!As Is ByDesign VidGen/content-production/**/*.csv
-!As Is ByDesign VidGen/content-production/**/*.md
-!As Is ByDesign VidGen/content-production/**/*.txt
+*/content-production/production/*/03_voiceover/sentences/*.wav
+*/content-production/production/*/03_voiceover/sentences/*.mp3
+*/content-production/production/*/03_voiceover/sentences/*.m4a
+*/content-production/production/*/03_voiceover/master.wav
+*/content-production/production/*/03_voiceover/master.mp3
+*/content-production/production/*/04_avatar/reference/*.png
+*/content-production/production/*/04_avatar/reference/*.jpg
+*/content-production/production/*/04_avatar/reference/*.jpeg
+*/content-production/production/*/04_avatar/clips/*.mp4
+*/content-production/production/*/04_avatar/clips/*.webm
+*/content-production/production/*/05_assets/original-footage/*
+*/content-production/production/*/05_assets/ai-visuals/*
+*/content-production/production/*/07_render/drafts/*.mp4
+*/content-production/production/*/07_render/final/*.mp4
+!*/content-production/**/.gitkeep
+!*/content-production/**/*.json
+!*/content-production/**/*.csv
+!*/content-production/**/*.md
+!*/content-production/**/*.txt
 
 # Raw interviewer materials (kept local, excluded from public repo)
 bahan/
 
 # Local studio auth session store & temp inbox
-As Is ByDesign VidGen/web/.sessions.json
+.sessions.json
+*/web/.sessions.json
 public/footage/_inbox/
 tmp/
 temp/
