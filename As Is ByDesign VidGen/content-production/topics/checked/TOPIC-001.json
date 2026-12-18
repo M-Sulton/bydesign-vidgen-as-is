@@ -1,0 +1,17 @@
+{
+  "id": "TOPIC-001",
+  "title": "Plan Your Robot Vacuum Dock Before Carpentry Starts",
+  "folder": "checked",
+  "audience": "BTO & resale condo owners (Singapore)",
+  "summary": "Most homeowners hide the robot vacuum dock inside carpentry as an afterthought — leading to blocked lids, trapped humid heat, missing power points, or no auto-water piping.",
+  "credibilityNotes": "Verified clearance specs across major docking stations and HDB plumbing guidelines before wet works.",
+  "singaporeRelevance": 5,
+  "factualVerified": true,
+  "linkedContentId": "CONTENT-001_robot-dock-v2",
+  "reviewer": "Andre",
+  "updatedAt": "2026-12-16T10:15:00.000Z",
+  "sources": [
+    { "title": "By Design Works Carpentry & M&E Planning Notes", "url": "https://bydesignworks.com/", "note": "Internal pre-carpentry checklist" },
+    { "title": "HDB Renovation Guidelines", "url": "https://www.hdb.gov.sg/", "note": "Licensed plumber routing for water inlet/drain" }
+  ]
+}

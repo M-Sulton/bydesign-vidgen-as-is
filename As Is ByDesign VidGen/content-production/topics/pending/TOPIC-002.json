@@ -1,0 +1,16 @@
+{
+  "id": "TOPIC-002",
+  "title": "E0 Plywood vs Standard Carpentry Boards in Humid Singapore",
+  "folder": "pending",
+  "audience": "Families renovating HDB / Condo kitchens & wardrobes",
+  "summary": "Explain formaldehyde emission standards (E0 vs E1) and moisture durability in Singapore's humid climate without exaggerated marketing claims.",
+  "credibilityNotes": "Needs Claude fact-check against Singapore Green Building Council (SGBC) & EN/CARB emission thresholds.",
+  "singaporeRelevance": 5,
+  "factualVerified": false,
+  "linkedContentId": null,
+  "reviewer": "",
+  "updatedAt": "2026-12-17T08:00:00.000Z",
+  "sources": [
+    { "title": "By Design Works E0 Plywood Specification", "url": "https://bydesignworks.com/", "note": "Referenced in brand website overview" }
+  ]
+}

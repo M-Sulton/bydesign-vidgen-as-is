@@ -1,0 +1,201 @@
+@import "tailwindcss";
+
+:root {
+  --bd-sand: #cbb18d;
+  --bd-sand-dark: #a68960;
+  --bd-sand-tint: #f6f2eb;
+  --bd-slate: #41484f;
+  --bd-slate-deep: #24292e;
+  --bd-ink: #111315;
+  --bd-black: #000000;
+  --bd-muted: #808285;
+  --bd-subtle: #bcbec0;
+  --bd-plaster: #f7f5f1;
+  --bd-line: #e4e1da;
+  --bd-line-strong: #cfc9be;
+  --bd-ok: #4d8a60;
+  --bd-ok-bg: #f1f7f3;
+  --bd-warn: #9f793f;
+  --bd-warn-bg: #faf5eb;
+  --bd-danger: #a94438;
+  --bd-danger-bg: #fbf2f1;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: "Roboto", "Helvetica Neue", Arial, sans-serif;
+    background-color: #ffffff;
+    color: var(--bd-ink);
+    font-feature-settings: "kern" 1;
+  }
+
+  h1,
+  h2,
+  .font-display {
+    font-family: "Roboto Condensed", "Roboto", Arial, sans-serif;
+  }
+
+  code,
+  pre,
+  .font-mono-num {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle architectural drafting grid for login / canvas anchors */
+.bd-grid-dark {
+  background-color: #101214;
+  background-image:
+    linear-gradient(to right, rgba(203, 177, 141, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(203, 177, 141, 0.07) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Breathing dot field matching Robot Dock v2 RDV2 DotField layer */
+.bd-dotfield {
+  background-color: #0e1013;
+  background-image: radial-gradient(rgba(203, 177, 141, 0.24) 1px, transparent 1.2px);
+  background-size: 22px 22px;
+}
+
+/* Thin architectural scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d3cec5;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b5ae9f;
+}
+
+/* Markdown docs reader styling */
+.bd-prose {
+  color: #1f2428;
+  font-size: 14.5px;
+  line-height: 1.7;
+}
+.bd-prose h1 {
+  font-family: "Roboto Condensed", sans-serif;
+  font-size: 32px;
+  font-weight: 500;
+  color: var(--bd-slate);
+  letter-spacing: -0.01em;
+  border-bottom: 1px solid var(--bd-line);
+  padding-bottom: 12px;
+  margin-bottom: 20px;
+}
+.bd-prose h2 {
+  font-family: "Roboto Condensed", sans-serif;
+  font-size: 22px;
+  font-weight: 500;
+  color: var(--bd-slate);
+  margin-top: 32px;
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--bd-line);
+}
+.bd-prose h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--bd-slate);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-top: 22px;
+  margin-bottom: 8px;
+}
+.bd-prose p {
+  margin: 10px 0;
+  font-weight: 300;
+}
+.bd-prose strong {
+  font-weight: 600;
+  color: #111315;
+}
+.bd-prose ul,
+.bd-prose ol {
+  margin: 10px 0 14px 20px;
+  font-weight: 300;
+}
+.bd-prose li {
+  margin: 5px 0;
+}
+.bd-prose ul {
+  list-style: disc;
+}
+.bd-prose ol {
+  list-style: decimal;
+}
+.bd-prose blockquote {
+  border-left: 3px solid var(--bd-sand);
+  background: var(--bd-plaster);
+  padding: 12px 16px;
+  margin: 16px 0;
+  color: #363c42;
+}
+.bd-prose code {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 12.5px;
+  background: #f3f1ec;
+  border: 1px solid var(--bd-line);
+  padding: 1px 5px;
+}
+.bd-prose pre {
+  background: #111315;
+  color: #ece9e2;
+  padding: 16px;
+  overflow-x: auto;
+  margin: 14px 0;
+  border: 1px solid #262b31;
+}
+.bd-prose pre code {
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: inherit;
+  font-size: 12.5px;
+  line-height: 1.55;
+}
+.bd-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  font-size: 13.5px;
+}
+.bd-prose th {
+  text-align: left;
+  background: var(--bd-plaster);
+  border: 1px solid var(--bd-line);
+  padding: 9px 12px;
+  font-family: "Roboto Condensed", sans-serif;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: var(--bd-slate);
+}
+.bd-prose td {
+  border: 1px solid var(--bd-line);
+  padding: 9px 12px;
+  vertical-align: top;
+  font-weight: 300;
+}
+.bd-prose hr {
+  border: none;
+  border-top: 1px solid var(--bd-line);
+  margin: 28px 0;
+}
+.bd-prose a {
+  color: var(--bd-sand-dark);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
