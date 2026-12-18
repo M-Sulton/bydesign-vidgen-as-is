@@ -1,0 +1,14 @@
+{
+  "id": "TOPIC-003",
+  "title": "4-Room HDB Electrical & Smart Home Pre-Wiring Mistakes",
+  "folder": "rejected-or-needs-review",
+  "audience": "BTO owners planning smart switches & CCTV",
+  "summary": "Common neutral-wire and Zigbee/Matter hub placement mistakes before false ceilings are closed.",
+  "credibilityNotes": "Needs review: verify current LEW / HDB electrical rules before turning into public claims.",
+  "singaporeRelevance": 4,
+  "factualVerified": false,
+  "linkedContentId": null,
+  "reviewer": "Andre",
+  "updatedAt": "2026-12-16T15:30:00.000Z",
+  "sources": []
+}

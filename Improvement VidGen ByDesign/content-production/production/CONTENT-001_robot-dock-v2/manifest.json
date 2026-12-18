@@ -1,0 +1,312 @@
+{
+  "contentId": "CONTENT-001_robot-dock-v2",
+  "slug": "robot-dock-v2",
+  "title": "Plan Your Robot Vacuum Dock Before Carpentry Starts",
+  "audience": "Singapore homeowners (HDB / BTO / Resale Condo)",
+  "language": "Natural English (Singapore audience)",
+  "maxDurationSec": 90,
+  "actualDurationSec": 53.739,
+  "createdAt": "2026-12-16T09:00:00.000Z",
+  "updatedAt": "2026-12-18T18:00:00.000Z",
+  "owners": {
+    "workflow": "Ruth",
+    "presenter": "Sean",
+    "reviewer": "Andre"
+  },
+  "topic": {
+    "id": "TOPIC-001",
+    "title": "Plan Your Robot Vacuum Dock Before Carpentry Starts",
+    "folder": "checked",
+    "summary": "Most Singapore homeowners hide the robot vacuum dock inside carpentry as an afterthought — leading to blocked doors, trapped moisture, missing power points, or no auto-water piping.",
+    "credibilityNotes": "Verified clearance requirements across major docking stations (height, front exit apron, side airflow gap) and Singapore plumbing point routing guidelines for HDB service yards and kitchens.",
+    "singaporeRelevance": 5,
+    "factualVerified": true,
+    "sources": [
+      {
+        "title": "By Design Works Carpentry & M&E Planning Notes",
+        "url": "https://bydesignworks.com/",
+        "note": "Internal pre-carpentry power & water point checklist for built-in cabinetry"
+      },
+      {
+        "title": "HDB Renovation Guidelines — Plumbing & Electrical Modifications",
+        "url": "https://www.hdb.gov.sg/",
+        "note": "Confirm licensed plumber routing for auto-refill/drainage lines before wet works"
+      }
+    ]
+  },
+  "gates": {
+    "C_topic": {
+      "status": "approved",
+      "reviewer": "Andre",
+      "decidedAt": "2026-12-16T10:15:00.000Z",
+      "revisionRounds": 1,
+      "reviewMinutes": 14,
+      "manualOverride": false,
+      "notes": "Strong practical angle for BTO & resale owners. Proceed to copywriting with verified clearance facts."
+    },
+    "F_script": {
+      "status": "approved",
+      "locked": true,
+      "reviewer": "Ruth",
+      "decidedAt": "2026-12-16T11:40:00.000Z",
+      "revisionRounds": 2,
+      "reviewMinutes": 22,
+      "manualOverride": false,
+      "notes": "GPT draft sounded more natural for Singapore pacing; tightened hook and locked under 90s ceiling."
+    },
+    "I_audio": {
+      "status": "approved",
+      "verifiedAgainstActualAudio": true,
+      "reviewer": "Ruth",
+      "decidedAt": "2026-12-16T14:05:00.000Z",
+      "revisionRounds": 1,
+      "reviewMinutes": 18,
+      "manualOverride": false,
+      "notes": "RMS phrase gap narrowed from 6.2 to 1.9 LU; ending trim 0.025s applied to match video track."
+    },
+    "K_avatar": {
+      "status": "pending",
+      "reviewer": "",
+      "decidedAt": null,
+      "revisionRounds": 1,
+      "reviewMinutes": 15,
+      "manualOverride": false,
+      "notes": "Verify black smartwatch on LEFT wrist, thin yellow bracelet on RIGHT wrist, and mic stability on hook + closing clips.",
+      "qualityChecks": {
+        "identity": true,
+        "smartwatchLeft": true,
+        "yellowBraceletRight": true,
+        "handsAndMic": false,
+        "framing": true,
+        "lipSync": false
+      }
+    },
+    "M_storyboard": {
+      "status": "approved",
+      "reviewer": "Andre",
+      "decidedAt": "2026-12-17T09:50:00.000Z",
+      "revisionRounds": 2,
+      "reviewMinutes": 26,
+      "manualOverride": false,
+      "notes": "12 panels reviewed (RDV2Board). Showroom photos 2–9 require feathered brand blur boxes."
+    },
+    "O_final": {
+      "status": "pending",
+      "reviewer": "",
+      "decidedAt": null,
+      "revisionRounds": 0,
+      "reviewMinutes": 0,
+      "manualOverride": false,
+      "notes": "Awaiting final watch-through of robot-dock-v2-rev5.mp4.",
+      "checklist": {
+        "matchesScriptAndResearch": true,
+        "durationUnder90s": true,
+        "noAudioGlitches": true,
+        "visualsMatchStoryboard": true,
+        "seanHookClosingAndMiddle": true,
+        "avatarConsistency": false,
+        "greenScreenClean": true,
+        "syncAccurate": false,
+        "subtitlesReadable": true,
+        "noArtifactsOrBlankFrames": true
+      }
+    }
+  },
+  "script": {
+    "activeVersion": 2,
+    "provider": "gpt",
+    "targetWpm": 148,
+    "hook": "Planning to hide your robot vacuum dock inside your carpentry? Stop before your ID confirms the drawings.",
+    "body": "Most homeowners only pick the robot model after handover — and that is when problems start. First, the dock needs enough top clearance so the lid can open cleanly for dust bag and water tank refills. Second, give it breathing room on the sides and front, because trapped heat and warm humid air quickly ruin your laminate cabinet in Singapore weather. Third, if you are upgrading to an auto-water dock, your plumber needs to run the inlet and drainage pipes before tiling and carpentry go in. Fourth, place the power socket slightly higher and accessible — never buried directly behind the dock where the plug hits the base.",
+    "closing": "So if you're getting one, decide on the model early, so your ID can plan everything around it. Save this and follow for more reno insights.",
+    "guidelinesChecked": {
+      "singaporeEnglish": true,
+      "factualMatch": true,
+      "hookBodyClosingFlow": true,
+      "under90Seconds": true
+    },
+    "versions": [
+      {
+        "version": 1,
+        "provider": "claude",
+        "createdAt": "2026-12-16T10:45:00.000Z",
+        "note": "Initial Claude draft — factually solid, slightly formal cadence.",
+        "hook": "Thinking of concealing your robot vacuum dock within your built-in cabinetry? You should consider a few factors before approving your drawings.",
+        "body": "Many homeowners choose their robot vacuum only after renovation ends. That often creates clearance, ventilation, and utility issues. Ensure adequate vertical space for tank access, leave proper airflow margin around the enclosure, plan water inlet and drain lines before wet works if using an auto-water model, and keep the electrical socket accessible rather than blocked behind the station.",
+        "closing": "If you plan to buy one, confirm your model early so your interior designer can design the cabinet around it. Save this post for more renovation tips."
+      },
+      {
+        "version": 2,
+        "provider": "gpt",
+        "createdAt": "2026-12-16T11:25:00.000Z",
+        "note": "GPT comparison draft — perceived as warmer and more natural for Singapore viewers (locked).",
+        "hook": "Planning to hide your robot vacuum dock inside your carpentry? Stop before your ID confirms the drawings.",
+        "body": "Most homeowners only pick the robot model after handover — and that is when problems start. First, the dock needs enough top clearance so the lid can open cleanly for dust bag and water tank refills. Second, give it breathing room on the sides and front, because trapped heat and warm humid air quickly ruin your laminate cabinet in Singapore weather. Third, if you are upgrading to an auto-water dock, your plumber needs to run the inlet and drainage pipes before tiling and carpentry go in. Fourth, place the power socket slightly higher and accessible — never buried directly behind the dock where the plug hits the base.",
+        "closing": "So if you're getting one, decide on the model early, so your ID can plan everything around it. Save this and follow for more reno insights."
+      }
+    ]
+  },
+  "voiceover": {
+    "masterFile": null,
+    "masterDurationSec": 53.739,
+    "timestampsVerified": true,
+    "rmsGapBeforeLu": 6.2,
+    "rmsGapAfterLu": 1.9,
+    "hookGainDb": 2.3,
+    "endingTrimSec": 0.025,
+    "gapSec": 0.28,
+    "sentences": [
+      { "index": 1, "code": "001", "section": "hook", "text": "Planning to hide your robot vacuum dock inside your carpentry?", "start": 0.25, "end": 3.15, "status": "approved", "attempts": 2, "credits": 18, "audioFile": null },
+      { "index": 2, "code": "002", "section": "body", "text": "Stop before your ID confirms the drawings.", "start": 3.40, "end": 5.85, "status": "approved", "attempts": 1, "credits": 9, "audioFile": null },
+      { "index": 3, "code": "003", "section": "body", "text": "Most homeowners only pick the robot model after handover — and that is when problems start.", "start": 6.13, "end": 11.45, "status": "approved", "attempts": 1, "credits": 14, "audioFile": null },
+      { "index": 4, "code": "004", "section": "body", "text": "First, the dock needs enough top clearance so the lid can open cleanly for dust bag and water tank refills.", "start": 11.75, "end": 17.80, "status": "approved", "attempts": 2, "credits": 24, "audioFile": null },
+      { "index": 5, "code": "005", "section": "body", "text": "Second, give it breathing room on the sides and front,", "start": 18.10, "end": 21.10, "status": "approved", "attempts": 1, "credits": 10, "audioFile": null },
+      { "index": 6, "code": "006", "section": "body", "text": "because trapped heat and warm humid air quickly ruin your laminate cabinet in Singapore weather.", "start": 21.38, "end": 26.85, "status": "approved", "attempts": 1, "credits": 15, "audioFile": null },
+      { "index": 7, "code": "007", "section": "body", "text": "Third, if you are upgrading to an auto-water dock, your plumber needs to run the inlet and drainage pipes before tiling and carpentry go in.", "start": 27.20, "end": 34.45, "status": "approved", "attempts": 3, "credits": 36, "audioFile": null },
+      { "index": 8, "code": "008", "section": "body", "text": "Fourth, place the power socket slightly higher and accessible — never buried directly behind the dock where the plug hits the base.", "start": 34.80, "end": 42.10, "status": "approved", "attempts": 1, "credits": 19, "audioFile": null },
+      { "index": 9, "code": "009", "section": "body", "text": "Every extra centimetre planned upfront saves you from expensive cabinet alterations later.", "start": 42.45, "end": 46.60, "status": "approved", "attempts": 1, "credits": 13, "audioFile": null },
+      { "index": 10, "code": "010", "section": "closing", "text": "So if you're getting one,", "start": 47.18, "end": 47.98, "status": "approved", "attempts": 1, "credits": 6, "audioFile": null },
+      { "index": 11, "code": "011", "section": "closing", "text": "decide on the model early,", "start": 48.28, "end": 49.43, "status": "approved", "attempts": 1, "credits": 7, "audioFile": null },
+      { "index": 12, "code": "012", "section": "closing", "text": "so your ID can plan everything around it.", "start": 49.73, "end": 51.23, "status": "approved", "attempts": 1, "credits": 9, "audioFile": null },
+      { "index": 13, "code": "013", "section": "closing", "text": "Save this and follow for more reno insights.", "start": 51.63, "end": 53.48, "status": "approved", "attempts": 2, "credits": 16, "audioFile": null }
+    ]
+  },
+  "avatar": {
+    "mode": "7s",
+    "referenceFile": null,
+    "showInMiddle": true,
+    "greenScreenSpec": {
+      "colorMatrix": "BT.709",
+      "excessLow": 12,
+      "excessHigh": 30,
+      "medianBlurPx": 5,
+      "gaussianSigma": 1,
+      "codec": "libvpx-vp9 (yuva420p, CRF 14)"
+    },
+    "clips": [
+      {
+        "id": "sean-hook",
+        "slot": "hook",
+        "mandatory": true,
+        "masterStart": 0.0,
+        "masterEnd": 5.85,
+        "durationSec": 5.85,
+        "expression": "calm, focused eye contact, ready to continue",
+        "status": "approved",
+        "attempts": 2,
+        "credits": 60,
+        "videoFile": null,
+        "framing": "Full-frame hook scale 1/1.19 offset (-124, -426) px"
+      },
+      {
+        "id": "sean-middle",
+        "slot": "middle",
+        "mandatory": false,
+        "masterStart": 18.10,
+        "masterEnd": 24.80,
+        "durationSec": 6.70,
+        "expression": "calm, friendly explanatory tone",
+        "status": "retry_needed",
+        "attempts": 2,
+        "credits": 60,
+        "videoFile": null,
+        "framing": "Size L bottom-right 778x1382 at (452, 538) px"
+      },
+      {
+        "id": "sean-closing",
+        "slot": "closing",
+        "mandatory": true,
+        "masterStart": 46.93,
+        "masterEnd": 53.93,
+        "durationSec": 7.00,
+        "expression": "natural, warm smile held steady (Appendix A verbatim)",
+        "status": "approved",
+        "attempts": 1,
+        "credits": 30,
+        "videoFile": null,
+        "framing": "Size L bottom-right 778x1382 at (452, 538) px"
+      }
+    ]
+  },
+  "storyboard": {
+    "version": 2,
+    "compositionId": "RDV2Board",
+    "captionsEndSec": 51.4,
+    "scenes": [
+      { "panel": 1, "timeRange": "00:00.00–00:03.40", "startSec": 0.0, "endSec": 3.4, "narration": "Planning to hide your robot vacuum dock inside your carpentry?", "visualDirection": "Full-frame Sean punch-in over dark DotField; subtle sand architectural frame line draws around title.", "assetSource": "Remotion Code / SVG", "seanOnScreen": true, "transition": "punch-in zoom + blurFade (10f)" },
+      { "panel": 2, "timeRange": "00:03.40–00:06.13", "startSec": 3.4, "endSec": 6.13, "narration": "Stop before your ID confirms the drawings.", "visualDirection": "KineticText headline snaps on with sand underline; white-line dock elevation sketch draws itself.", "assetSource": "Remotion Code / SVG", "seanOnScreen": true, "transition": "blurFade (10f)" },
+      { "panel": 3, "timeRange": "00:06.13–00:11.75", "startSec": 6.13, "endSec": 11.75, "narration": "Most homeowners only pick the robot model after handover — and that is when problems start.", "visualDirection": "Showroom PhotoCard #2 with feathered brand blur wipes to white-line pencil sketch (--paper).", "assetSource": "Original Footage", "seanOnScreen": false, "transition": "photo-to-sketch wipe" },
+      { "panel": 4, "timeRange": "00:11.75–00:15.00", "startSec": 11.75, "endSec": 15.0, "narration": "First, the dock needs enough top clearance...", "visualDirection": "Diagrams.tsx vertical clearance arrow diagram; Robot.tsx parked inside cabinet recess.", "assetSource": "Remotion Code / SVG", "seanOnScreen": false, "transition": "DrawPath reveal" },
+      { "panel": 5, "timeRange": "00:15.00–00:18.10", "startSec": 15.0, "endSec": 18.1, "narration": "...so the lid can open cleanly for dust bag and water tank refills.", "visualDirection": "Animated lid lift arc with red/sand collision callout; MonoLabel clearance note.", "assetSource": "Remotion Code / SVG", "seanOnScreen": false, "transition": "blurFade (10f)" },
+      { "panel": 6, "timeRange": "00:18.10–00:21.38", "startSec": 18.1, "endSec": 21.38, "narration": "Second, give it breathing room on the sides and front...", "visualDirection": "Airflow arrow schematic + Sean Size L bottom-right (muted clip synced to master VO).", "assetSource": "Original Footage", "seanOnScreen": true, "transition": "glide to Size L" },
+      { "panel": 7, "timeRange": "00:21.38–00:27.20", "startSec": 21.38, "endSec": 27.2, "narration": "...because trapped heat and warm humid air quickly ruin your laminate cabinet in Singapore weather.", "visualDirection": "Warm air haze SVG rising inside tight cabinet with SG humidity badge; Sean exits down/blur.", "assetSource": "Remotion Code / SVG", "seanOnScreen": true, "transition": "exit down + fade" },
+      { "panel": 8, "timeRange": "00:27.20–00:31.00", "startSec": 27.2, "endSec": 31.0, "narration": "Third, if you are upgrading to an auto-water dock...", "visualDirection": "Showroom PhotoCard #3 (brand blurred) showing plumbing stub-out before carpentry installation.", "assetSource": "Original Footage", "seanOnScreen": false, "transition": "blurFade (10f)" },
+      { "panel": 9, "timeRange": "00:31.00–00:34.80", "startSec": 31.0, "endSec": 34.8, "narration": "...your plumber needs to run the inlet and drainage pipes before tiling and carpentry go in.", "visualDirection": "Diagrams.tsx piping schematic (inlet blue/slate, drain dashed) aligned to water-section syllable peaks.", "assetSource": "Remotion Code / SVG", "seanOnScreen": false, "transition": "DrawPath reveal" },
+      { "panel": 10, "timeRange": "00:34.80–00:42.45", "startSec": 34.8, "endSec": 42.45, "narration": "Fourth, place the power socket slightly higher and accessible — never buried directly behind the dock...", "visualDirection": "Side-view elevation showing raised 13A socket clearance vs blocked plug behind station.", "assetSource": "Remotion Code / SVG", "seanOnScreen": false, "transition": "blurFade (10f)" },
+      { "panel": 11, "timeRange": "00:42.45–00:46.93", "startSec": 42.45, "endSec": 46.93, "narration": "Every extra centimetre planned upfront saves you from expensive cabinet alterations later.", "visualDirection": "Robot.tsx exits dock along along() path with subtle dust marks & checkmark Badge.", "assetSource": "AI Visual", "seanOnScreen": false, "transition": "blurFade (10f)" },
+      { "panel": 12, "timeRange": "00:46.93–00:53.74", "startSec": 46.93, "endSec": 53.74, "narration": "So if you're getting one, decide on the model early... Save this and follow for more reno insights.", "visualDirection": "Sean Closing Size L (warm final smile); Bookmark icon pops on CTA; captions stop at CAPTIONS_END (51.4s).", "assetSource": "Remotion Code / SVG", "seanOnScreen": true, "transition": "blurFade (10f) + hold" }
+    ]
+  },
+  "assets": {
+    "originalFootage": [
+      { "slot": "photo-02", "filename": "showroom-dock-bay.jpg", "blurBoxes": [{ "x0": 0.34, "y0": 0.42, "x1": 0.58, "y1": 0.49, "label": "Brand logo" }], "sketchPaper": true, "uploaded": false },
+      { "slot": "photo-03", "filename": "service-yard-plumbing.jpg", "blurBoxes": [{ "x0": 0.62, "y0": 0.28, "x1": 0.85, "y1": 0.36, "label": "Product code" }], "sketchPaper": true, "uploaded": false },
+      { "slot": "photo-04", "filename": "power-socket-clearance.jpg", "blurBoxes": [{ "x0": 0.15, "y0": 0.72, "x1": 0.39, "y1": 0.79, "label": "Supplier tag" }], "sketchPaper": false, "uploaded": false }
+    ],
+    "aiVisuals": [
+      { "slot": "ai-01", "filename": "robot-cabinet-cutaway.png", "notes": "Clean architectural cutaway matching #41484f & #cbb18d palette", "uploaded": false }
+    ]
+  },
+  "renders": {
+    "drafts": [
+      {
+        "filename": "robot-dock-v2-rev5.mp4",
+        "createdAt": "2026-12-18T14:20:00.000Z",
+        "durationSec": 53.739,
+        "frames": 1612,
+        "fps": 30,
+        "resolution": "1080x1920",
+        "codec": "h264 (crf=18)",
+        "clippingDetected": false,
+        "command": "npx remotion render RDV2 out/robot-dock-v2-rev5.mp4 --codec=h264 --crf=18",
+        "notes": "SFX volume lowered at 19.88s after single clipping incident."
+      }
+    ],
+    "final": []
+  },
+  "metrics": {
+    "baselineHours": 8,
+    "byStage": {
+      "step1_topics": { "handsOnMin": 25, "waitMin": 10, "attempts": 2, "failedAttempts": 0, "credits": 12 },
+      "step2_script": { "handsOnMin": 40, "waitMin": 15, "attempts": 3, "failedAttempts": 1, "credits": 28 },
+      "step3_voiceover": { "handsOnMin": 55, "waitMin": 22, "attempts": 18, "failedAttempts": 5, "credits": 194 },
+      "step4_audioMerge": { "handsOnMin": 38, "waitMin": 12, "attempts": 3, "failedAttempts": 1, "credits": 14 },
+      "step5_avatar": { "handsOnMin": 48, "waitMin": 35, "attempts": 5, "failedAttempts": 2, "credits": 150 },
+      "step6_storyboard": { "handsOnMin": 65, "waitMin": 18, "attempts": 2, "failedAttempts": 0, "credits": 32 },
+      "step7_render": { "handsOnMin": 72, "waitMin": 44, "attempts": 5, "failedAttempts": 2, "credits": 45 },
+      "step8_review": { "handsOnMin": 28, "waitMin": 0, "attempts": 2, "failedAttempts": 1, "credits": 0 }
+    },
+    "creditsByTool": {
+      "Claude": 78,
+      "ChatGPT (GPT)": 22,
+      "MiniMax": 194,
+      "Google Flow (Omni)": 150,
+      "Claude Code": 31
+    }
+  },
+  "bottlenecks": [
+    { "stage": "Step 3 — MiniMax VO", "severity": "high", "description": "Manual one-sentence generation & file renaming across 13 clips with 5 retries.", "adHocRef": false },
+    { "stage": "Step 4 — Timestamps", "severity": "high", "description": "No forced alignment available (Whisper/HuggingFace blocked); manual phrase & syllable timing caused caption drift twice.", "adHocRef": true },
+    { "stage": "Step 2/4 — voiceover-v2.mp3", "severity": "medium", "description": "New hook (+2.3 dB) padded to 3.15s was assembled with an unsaved ad-hoc ffmpeg command.", "adHocRef": true },
+    { "stage": "Step 5 — Clip Offsets & Framing", "severity": "medium", "description": "Cross-correlation offsets & head-size scaling (1/1.19, -124, -426) were unsaved one-off scripts.", "adHocRef": true },
+    { "stage": "Step 5 — Original Green-Screen MP4s", "severity": "medium", "description": "Raw MP4s in public/footage/_inbox/ are not kept in git; re-keying requires manual re-upload.", "adHocRef": true },
+    { "stage": "Step 7 — Full Remotion Render", "severity": "low", "description": "Background renders lost twice on container restart; each full render takes several minutes.", "adHocRef": false }
+  ],
+  "auditLog": [
+    { "timestamp": "2026-12-16T10:15:00.000Z", "actor": "Andre", "gate": "C_topic", "action": "approved", "note": "Verified Singapore HDB plumbing/clearance angle. Routed TOPIC-001 to checked/." },
+    { "timestamp": "2026-12-16T11:40:00.000Z", "actor": "Ruth", "gate": "F_script", "action": "approved", "note": "Locked script v2 (GPT comparison). Estimated duration 52.8s <= 90s." },
+    { "timestamp": "2026-12-16T14:05:00.000Z", "actor": "Ruth", "gate": "I_audio", "action": "approved", "note": "Merged 13 clips, RMS gap 6.2 -> 1.9 LU, verified timestamps against actual audio." },
+    { "timestamp": "2026-12-17T09:50:00.000Z", "actor": "Andre", "gate": "M_storyboard", "action": "approved", "note": "Approved 12 panels on RDV2Board with blur boxes on showroom photos 2–4." },
+    { "timestamp": "2026-12-18T14:20:00.000Z", "actor": "Claude Code", "gate": "render", "action": "draft_created", "note": "Rendered robot-dock-v2-rev5.mp4 (53.739s, 1612f, 1080x1920, h264 crf=18)." }
+  ]
+}
