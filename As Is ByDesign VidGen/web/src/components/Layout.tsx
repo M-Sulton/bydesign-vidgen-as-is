@@ -256,13 +256,13 @@ export function Layout({ children }: { children: React.ReactNode }) {
         </header>
 
         {/* Page Body */}
-        <main className="mx-auto w-full max-w-[1380px] flex-1 px-5 py-7 lg:px-8">
+        <main className="mx-auto w-full max-w-[1440px] flex-1 px-5 py-6 lg:px-8 lg:py-8 xl:max-w-[1620px] 2xl:max-w-[2040px] 2xl:px-12">
           {children}
         </main>
 
         {/* Authentic black By Design Works footer anchor */}
-        <footer className="border-t border-[#e4e1da] bg-[#000000] px-5 py-4 text-[#bcbec0] lg:px-8">
-          <div className="mx-auto flex max-w-[1380px] flex-col items-start justify-between gap-2 text-[11px] sm:flex-row sm:items-center">
+        <footer className="border-t border-[#e4e1da] bg-[#000000] px-5 py-4 text-[#bcbec0] lg:px-8 2xl:px-12">
+          <div className="mx-auto flex max-w-[1440px] flex-col items-start justify-between gap-2 text-[11px] sm:flex-row sm:items-center xl:max-w-[1620px] 2xl:max-w-[2040px]">
             <div className="flex items-center gap-3">
               <ByDesignWordmark size="sm" tone="sand" />
               <span className="text-[#4a5056]">|</span>

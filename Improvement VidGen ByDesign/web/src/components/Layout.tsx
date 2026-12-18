@@ -276,12 +276,12 @@ export function Layout({ children }: { children: React.ReactNode }) {
           </div>
         </header>
 
-        <main className="bd-enter mx-auto w-full max-w-[1400px] flex-1 px-5 py-7 lg:px-9 lg:py-9">
+        <main className="bd-enter mx-auto w-full max-w-[1440px] flex-1 px-5 py-6 lg:px-8 lg:py-8 xl:max-w-[1620px] 2xl:max-w-[2040px] 2xl:px-12">
           {children}
         </main>
 
-        <footer className="border-t border-[var(--bd-border)] bg-[#0f1114] px-5 py-5 text-[#b5bac0] lg:px-9">
-          <div className="mx-auto flex max-w-[1400px] flex-col items-start justify-between gap-3 text-[11.5px] sm:flex-row sm:items-center">
+        <footer className="border-t border-[var(--bd-border)] bg-[#0f1114] px-5 py-5 text-[#b5bac0] lg:px-8 2xl:px-12">
+          <div className="mx-auto flex max-w-[1440px] flex-col items-start justify-between gap-3 text-[11.5px] sm:flex-row sm:items-center xl:max-w-[1620px] 2xl:max-w-[2040px]">
             <div className="flex items-center gap-3.5">
               <ByDesignWordmark size="sm" tone="sand" />
               <span className="text-[#3e454e]">|</span>
