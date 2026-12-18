@@ -3,6 +3,7 @@ import { Navigate } from "react-router-dom";
 import { Lock } from "lucide-react";
 import { useStudio } from "../context/StudioContext";
 import { ByDesignWordmark } from "../components/BrandLogo";
+import { ThemeToggle } from "../components/ThemeToggle";
 
 export function LoginPage() {
   const { user, login } = useStudio();
@@ -81,8 +82,11 @@ export function LoginPage() {
         </div>
       </div>
 
-      {/* Right clean crisp white login panel */}
-      <div className="flex items-center justify-center bg-white p-8 lg:p-14">
+      {/* Right clean crisp white / dark login panel */}
+      <div className="relative flex items-center justify-center bg-white p-8 lg:p-14">
+        <div className="absolute right-6 top-6">
+          <ThemeToggle />
+        </div>
         <div className="w-full max-w-sm">
           <div className="mb-8 border-b border-[#e4e1da] pb-5">
             <div className="mb-3 inline-flex h-9 w-9 items-center justify-center border border-[#cbb18d] text-[#a68960]">

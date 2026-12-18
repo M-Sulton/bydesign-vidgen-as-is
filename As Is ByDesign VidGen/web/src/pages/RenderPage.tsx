@@ -175,6 +175,7 @@ export function RenderPage() {
                   style={{ top: "75.3%" }}
                 >
                   <div
+                    data-keep-light="true"
                     className="inline-flex flex-wrap items-center justify-center gap-x-1.5 rounded-full bg-white px-3 py-1.5 text-[13px] font-bold text-[#959aa0] shadow-sm"
                     style={{ fontFamily: "'Inter Tight', sans-serif" }}
                   >

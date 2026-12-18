@@ -1,4 +1,5 @@
 import { useNavigate } from "react-router-dom";
+import { useTheme } from "../context/ThemeContext";
 import type { GateStatus, ProjectManifest } from "../types";
 
 interface FlowNode {
@@ -14,20 +15,35 @@ interface FlowNode {
   status: GateStatus | "done" | "active" | "idle";
 }
 
-function statusStyle(status: FlowNode["status"], kind: FlowNode["kind"]) {
+function statusStyle(status: FlowNode["status"], kind: FlowNode["kind"], isDark: boolean) {
+  if (isDark) {
+    if (status === "approved" || status === "done") {
+      return { fill: "#16241b", stroke: "#5da071", text: "#cfead6", sub: "#90b99c", badge: "#4d8a60" };
+    }
+    if (status === "revise" || status === "rejected") {
+      return { fill: "#2a1816", stroke: "#d97568", text: "#f5ccc7", sub: "#c89790", badge: "#a94438" };
+    }
+    if (status === "pending" || status === "active") {
+      return { fill: "#241f18", stroke: "#cbb18d", text: "#f0e5d5", sub: "#b8a68a", badge: "#a68960" };
+    }
+    if (kind === "branch") {
+      return { fill: "#181c21", stroke: "#3a424b", text: "#b3b8be", sub: "#828890", badge: "#565e67" };
+    }
+    return { fill: "#16191d", stroke: "#333a43", text: "#e4e0d8", sub: "#9298a0", badge: "#49525c" };
+  }
   if (status === "approved" || status === "done") {
-    return { fill: "#f1f7f3", stroke: "#4d8a60", text: "#234e31", badge: "#4d8a60" };
+    return { fill: "#f1f7f3", stroke: "#4d8a60", text: "#234e31", sub: "#6c7278", badge: "#4d8a60" };
   }
   if (status === "revise" || status === "rejected") {
-    return { fill: "#fbf2f1", stroke: "#a94438", text: "#7a251b", badge: "#a94438" };
+    return { fill: "#fbf2f1", stroke: "#a94438", text: "#7a251b", sub: "#6c7278", badge: "#a94438" };
   }
   if (status === "pending" || status === "active") {
-    return { fill: "#faf6ef", stroke: "#cbb18d", text: "#41484f", badge: "#a68960" };
+    return { fill: "#faf6ef", stroke: "#cbb18d", text: "#41484f", sub: "#6c7278", badge: "#a68960" };
   }
   if (kind === "branch") {
-    return { fill: "#f7f5f1", stroke: "#c9c4bb", text: "#60656a", badge: "#808285" };
+    return { fill: "#f7f5f1", stroke: "#c9c4bb", text: "#60656a", sub: "#6c7278", badge: "#808285" };
   }
-  return { fill: "#ffffff", stroke: "#d9d5cd", text: "#41484f", badge: "#bcbec0" };
+  return { fill: "#ffffff", stroke: "#d9d5cd", text: "#41484f", sub: "#6c7278", badge: "#bcbec0" };
 }
 
 /**
@@ -36,7 +52,13 @@ function statusStyle(status: FlowNode["status"], kind: FlowNode["kind"]) {
  */
 export function WorkflowDiagram({ project }: { project: ProjectManifest }) {
   const navigate = useNavigate();
+  const { isDark } = useTheme();
   const g = project.gates;
+  const edgeMain = isDark ? "#76808a" : "#41484f";
+  const edgeOk = isDark ? "#6fb383" : "#4d8a60";
+  const edgeNo = isDark ? "#df7a6d" : "#a94438";
+  const edgeRev = isDark ? "#9e8b70" : "#b5a58d";
+  const revLabel = isDark ? "#bfa989" : "#8d7858";
 
   const nodes: FlowNode[] = [
     // Row 1: Topic -> Research -> Gate C -> Branch D
@@ -81,73 +103,73 @@ export function WorkflowDiagram({ project }: { project: ProjectManifest }) {
   );
 
   return (
-    <div className="overflow-x-auto bg-[#fbfaf8] p-4">
+    <div className={`overflow-x-auto p-4 ${isDark ? "bg-[#121518]" : "bg-[#fbfaf8]"}`}>
       <svg viewBox="0 0 912 448" className="min-w-[820px] w-full">
         <defs>
           <marker id="arrow-slate" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
-            <path d="M0,0 L7,3.5 L0,7 z" fill="#41484f" />
+            <path d="M0,0 L7,3.5 L0,7 z" fill={edgeMain} />
           </marker>
           <marker id="arrow-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
-            <path d="M0,0 L7,3.5 L0,7 z" fill="#9a958b" />
+            <path d="M0,0 L7,3.5 L0,7 z" fill={edgeRev} />
           </marker>
         </defs>
 
         {/* Forward Edges */}
-        {arrow(byId.A.x + byId.A.w, 46, byId.B.x, 46, "#41484f")}
-        {arrow(byId.B.x + byId.B.w, 46, byId.C.x, 46, "#41484f")}
-        {arrow(byId.C.x + byId.C.w, 46, byId.D.x, 46, "#a94438", true)}
-        <text x="685" y="38" textAnchor="middle" fontSize="8.5" fill="#a94438" fontFamily="JetBrains Mono">NO</text>
+        {arrow(byId.A.x + byId.A.w, 46, byId.B.x, 46, edgeMain)}
+        {arrow(byId.B.x + byId.B.w, 46, byId.C.x, 46, edgeMain)}
+        {arrow(byId.C.x + byId.C.w, 46, byId.D.x, 46, edgeNo, true)}
+        <text x="685" y="38" textAnchor="middle" fontSize="8.5" fill={edgeNo} fontFamily="JetBrains Mono">NO</text>
 
-        {arrow(byId.C.x + byId.C.w / 2, 72, byId.E.x + byId.E.w / 2, 112, "#4d8a60")}
-        <text x="580" y="96" fontSize="8.5" fill="#4d8a60" fontFamily="JetBrains Mono">OK</text>
+        {arrow(byId.C.x + byId.C.w / 2, 72, byId.E.x + byId.E.w / 2, 112, edgeOk)}
+        <text x="580" y="96" fontSize="8.5" fill={edgeOk} fontFamily="JetBrains Mono">OK</text>
 
-        {arrow(byId.E.x, 138, byId.F.x + byId.F.w, 138, "#41484f")}
-        {arrow(byId.F.x, 138, byId.G.x + byId.G.w, 138, "#4d8a60")}
-        <text x="220" y="131" textAnchor="middle" fontSize="8.5" fill="#4d8a60" fontFamily="JetBrains Mono">OK</text>
+        {arrow(byId.E.x, 138, byId.F.x + byId.F.w, 138, edgeMain)}
+        {arrow(byId.F.x, 138, byId.G.x + byId.G.w, 138, edgeOk)}
+        <text x="220" y="131" textAnchor="middle" fontSize="8.5" fill={edgeOk} fontFamily="JetBrains Mono">OK</text>
 
-        {arrow(byId.G.x + byId.G.w / 2, 164, byId.H.x + byId.H.w / 2, 204, "#41484f")}
-        {arrow(byId.H.x + byId.H.w, 230, byId.I.x, 230, "#41484f")}
-        {arrow(byId.I.x + byId.I.w, 230, byId.J.x, 230, "#4d8a60")}
-        <text x="454" y="223" textAnchor="middle" fontSize="8.5" fill="#4d8a60" fontFamily="JetBrains Mono">OK</text>
-        {arrow(byId.J.x + byId.J.w, 230, byId.K.x, 230, "#41484f")}
+        {arrow(byId.G.x + byId.G.w / 2, 164, byId.H.x + byId.H.w / 2, 204, edgeMain)}
+        {arrow(byId.H.x + byId.H.w, 230, byId.I.x, 230, edgeMain)}
+        {arrow(byId.I.x + byId.I.w, 230, byId.J.x, 230, edgeOk)}
+        <text x="454" y="223" textAnchor="middle" fontSize="8.5" fill={edgeOk} fontFamily="JetBrains Mono">OK</text>
+        {arrow(byId.J.x + byId.J.w, 230, byId.K.x, 230, edgeMain)}
 
-        {arrow(byId.K.x + byId.K.w / 2, 256, byId.L.x + byId.L.w / 2, 296, "#4d8a60")}
-        <text x="812" y="280" fontSize="8.5" fill="#4d8a60" fontFamily="JetBrains Mono">OK</text>
+        {arrow(byId.K.x + byId.K.w / 2, 256, byId.L.x + byId.L.w / 2, 296, edgeOk)}
+        <text x="812" y="280" fontSize="8.5" fill={edgeOk} fontFamily="JetBrains Mono">OK</text>
 
-        {arrow(byId.L.x, 322, byId.M.x + byId.M.w, 322, "#41484f")}
-        {arrow(byId.M.x, 322, byId.N.x + byId.N.w, 322, "#4d8a60")}
-        <text x="454" y="315" textAnchor="middle" fontSize="8.5" fill="#4d8a60" fontFamily="JetBrains Mono">OK</text>
-        {arrow(byId.N.x, 322, byId.O.x + byId.O.w, 322, "#41484f")}
+        {arrow(byId.L.x, 322, byId.M.x + byId.M.w, 322, edgeMain)}
+        {arrow(byId.M.x, 322, byId.N.x + byId.N.w, 322, edgeOk)}
+        <text x="454" y="315" textAnchor="middle" fontSize="8.5" fill={edgeOk} fontFamily="JetBrains Mono">OK</text>
+        {arrow(byId.N.x, 322, byId.O.x + byId.O.w, 322, edgeMain)}
 
         {/* O -> P */}
         <path
           d={`M ${byId.O.x + byId.O.w / 2} 348 L ${byId.O.x + byId.O.w / 2} 406 L ${byId.P.x} 406`}
           fill="none"
-          stroke="#4d8a60"
+          stroke={edgeOk}
           strokeWidth={1.5}
           markerEnd="url(#arrow-slate)"
         />
-        <text x="155" y="399" fontSize="8.5" fill="#4d8a60" fontFamily="JetBrains Mono">APPROVED</text>
+        <text x="155" y="399" fontSize="8.5" fill={edgeOk} fontFamily="JetBrains Mono">APPROVED</text>
 
         {/* Revision feedback loops (subtle dashed arches) */}
-        <path d="M 337 112 Q 454 88 538 112" fill="none" stroke="#b5a58d" strokeWidth={1} strokeDasharray="3 3" markerEnd="url(#arrow-muted)" />
-        <text x="454" y="96" textAnchor="middle" fontSize="7.5" fill="#8d7858" fontFamily="JetBrains Mono">revise → E</text>
+        <path d="M 337 112 Q 454 88 538 112" fill="none" stroke={edgeRev} strokeWidth={1} strokeDasharray="3 3" markerEnd="url(#arrow-muted)" />
+        <text x="454" y="96" textAnchor="middle" fontSize="7.5" fill={revLabel} fontFamily="JetBrains Mono">revise → E</text>
 
-        <path d="M 337 204 Q 210 180 120 164" fill="none" stroke="#b5a58d" strokeWidth={1} strokeDasharray="3 3" markerEnd="url(#arrow-muted)" />
-        <text x="235" y="182" textAnchor="middle" fontSize="7.5" fill="#8d7858" fontFamily="JetBrains Mono">revise → G</text>
+        <path d="M 337 204 Q 210 180 120 164" fill="none" stroke={edgeRev} strokeWidth={1} strokeDasharray="3 3" markerEnd="url(#arrow-muted)" />
+        <text x="235" y="182" textAnchor="middle" fontSize="7.5" fill={revLabel} fontFamily="JetBrains Mono">revise → G</text>
 
-        <path d="M 800 204 Q 684 180 570 204" fill="none" stroke="#b5a58d" strokeWidth={1} strokeDasharray="3 3" markerEnd="url(#arrow-muted)" />
-        <text x="685" y="188" textAnchor="middle" fontSize="7.5" fill="#8d7858" fontFamily="JetBrains Mono">revise → J</text>
+        <path d="M 800 204 Q 684 180 570 204" fill="none" stroke={edgeRev} strokeWidth={1} strokeDasharray="3 3" markerEnd="url(#arrow-muted)" />
+        <text x="685" y="188" textAnchor="middle" fontSize="7.5" fill={revLabel} fontFamily="JetBrains Mono">revise → J</text>
 
-        <path d="M 569 296 Q 685 274 785 296" fill="none" stroke="#b5a58d" strokeWidth={1} strokeDasharray="3 3" markerEnd="url(#arrow-muted)" />
-        <text x="685" y="279" textAnchor="middle" fontSize="7.5" fill="#8d7858" fontFamily="JetBrains Mono">revise → L</text>
+        <path d="M 569 296 Q 685 274 785 296" fill="none" stroke={edgeRev} strokeWidth={1} strokeDasharray="3 3" markerEnd="url(#arrow-muted)" />
+        <text x="685" y="279" textAnchor="middle" fontSize="7.5" fill={revLabel} fontFamily="JetBrains Mono">revise → L</text>
 
-        <path d="M 108 296 Q 222 274 332 296" fill="none" stroke="#b5a58d" strokeWidth={1} strokeDasharray="3 3" markerEnd="url(#arrow-muted)" />
-        <text x="222" y="279" textAnchor="middle" fontSize="7.5" fill="#8d7858" fontFamily="JetBrains Mono">revise → N</text>
+        <path d="M 108 296 Q 222 274 332 296" fill="none" stroke={edgeRev} strokeWidth={1} strokeDasharray="3 3" markerEnd="url(#arrow-muted)" />
+        <text x="222" y="279" textAnchor="middle" fontSize="7.5" fill={revLabel} fontFamily="JetBrains Mono">revise → N</text>
 
         {/* Nodes */}
         {nodes.map((node) => {
-          const st = statusStyle(node.status, node.kind);
+          const st = statusStyle(node.status, node.kind, isDark);
           const isGate = node.kind === "gate";
           const isFinal = node.kind === "final";
           return (
@@ -201,7 +223,7 @@ export function WorkflowDiagram({ project }: { project: ProjectManifest }) {
                   y={node.y + 39}
                   fontSize="9.2"
                   fontFamily="Roboto, sans-serif"
-                  fill={isFinal && node.status !== "approved" ? "#b8b3a8" : "#6c7278"}
+                  fill={isFinal && node.status !== "approved" ? "#b8b3a8" : st.sub}
                 >
                   {node.sub}
                 </text>

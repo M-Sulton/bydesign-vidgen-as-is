@@ -1,6 +1,7 @@
 import React from "react";
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import { StudioProvider, useStudio } from "./context/StudioContext";
+import { ThemeProvider } from "./context/ThemeContext";
 import { Layout } from "./components/Layout";
 import { LoginPage } from "./pages/LoginPage";
 import { DashboardPage } from "./pages/DashboardPage";
@@ -30,25 +31,27 @@ function Protected({ children }: { children: React.ReactNode }) {
 
 export function App() {
   return (
-    <StudioProvider>
-      <BrowserRouter>
-        <Routes>
-          <Route path="/login" element={<LoginPage />} />
-          <Route path="/" element={<Protected><DashboardPage /></Protected>} />
-          <Route path="/approvals" element={<Protected><ApprovalsPage /></Protected>} />
-          <Route path="/topics" element={<Protected><TopicsPage /></Protected>} />
-          <Route path="/script" element={<Protected><ScriptPage /></Protected>} />
-          <Route path="/voiceover" element={<Protected><VoiceOverPage /></Protected>} />
-          <Route path="/avatar" element={<Protected><AvatarPage /></Protected>} />
-          <Route path="/storyboard" element={<Protected><StoryboardPage /></Protected>} />
-          <Route path="/render" element={<Protected><RenderPage /></Protected>} />
-          <Route path="/metrics" element={<Protected><MetricsPage /></Protected>} />
-          <Route path="/assets-manifest" element={<Protected><AssetsManifestPage /></Protected>} />
-          <Route path="/docs" element={<Protected><DocsPage /></Protected>} />
-          <Route path="*" element={<Navigate to="/" replace />} />
-        </Routes>
-      </BrowserRouter>
-    </StudioProvider>
+    <ThemeProvider>
+      <StudioProvider>
+        <BrowserRouter>
+          <Routes>
+            <Route path="/login" element={<LoginPage />} />
+            <Route path="/" element={<Protected><DashboardPage /></Protected>} />
+            <Route path="/approvals" element={<Protected><ApprovalsPage /></Protected>} />
+            <Route path="/topics" element={<Protected><TopicsPage /></Protected>} />
+            <Route path="/script" element={<Protected><ScriptPage /></Protected>} />
+            <Route path="/voiceover" element={<Protected><VoiceOverPage /></Protected>} />
+            <Route path="/avatar" element={<Protected><AvatarPage /></Protected>} />
+            <Route path="/storyboard" element={<Protected><StoryboardPage /></Protected>} />
+            <Route path="/render" element={<Protected><RenderPage /></Protected>} />
+            <Route path="/metrics" element={<Protected><MetricsPage /></Protected>} />
+            <Route path="/assets-manifest" element={<Protected><AssetsManifestPage /></Protected>} />
+            <Route path="/docs" element={<Protected><DocsPage /></Protected>} />
+            <Route path="*" element={<Navigate to="/" replace />} />
+          </Routes>
+        </BrowserRouter>
+      </StudioProvider>
+    </ThemeProvider>
   );
 }
 

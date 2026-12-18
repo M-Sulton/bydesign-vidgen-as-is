@@ -17,7 +17,9 @@ import {
   X,
 } from "lucide-react";
 import { useStudio } from "../context/StudioContext";
+import { useTheme } from "../context/ThemeContext";
 import { ByDesignWordmark } from "./BrandLogo";
+import { ThemeToggle } from "./ThemeToggle";
 import { Btn } from "./Ui";
 
 const NAV_GROUPS = [
@@ -51,6 +53,7 @@ const NAV_GROUPS = [
 
 export function Layout({ children }: { children: React.ReactNode }) {
   const { user, logout, projects, activeProject, setActiveProjectId, createNewProject, toast, notify } = useStudio();
+  const { isDark } = useTheme();
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [newModal, setNewModal] = useState(false);
   const [newTitle, setNewTitle] = useState("");
@@ -85,7 +88,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
     <div className="flex h-full flex-col bg-[#fbfaf8]">
       <div className="flex h-16 items-center justify-between border-b border-[#e4e1da] bg-white px-5">
         <div className="flex flex-col">
-          <ByDesignWordmark size="sm" tone="slate" />
+          <ByDesignWordmark size="sm" tone={isDark ? "sand" : "slate"} />
           <span className="mt-1 font-mono-num text-[9.5px] uppercase tracking-[0.14em] text-[#a68960]">
             VidGen · AS-IS Studio
           </span>
@@ -236,7 +239,8 @@ export function Layout({ children }: { children: React.ReactNode }) {
               </span>
             </div>
           </div>
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-3">
+            <ThemeToggle />
             <span className="hidden border border-[#e4e1da] bg-[#fbfaf8] px-2.5 py-1 font-mono-num text-[10px] uppercase tracking-[0.1em] text-[#41484f] sm:inline-block">
               AS-IS CLONE · HYBRID HUMAN-GATED
             </span>
